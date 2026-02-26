@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Memory Game</title>
+  </head>
+  <body>
+    <div class="main">
+      <h1>Memory Game</h1>
+      <div id="info">
+        <div class="info-item">
+          <label>Grid:</label>
+
+          <input type="text" id="grid-size" list="myOptions" placeholder="0" />
+
+          <datalist id="myOptions">
+            <option value="4"></option>
+            <option value="16"></option>
+            <option value="36"></option>
+          </datalist>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-shuffle"></i>
+          <span>Moves: <strong id="moves">0</strong></span>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-clock"></i>
+          <span>Time: <strong id="timer">0</strong>s</span>
+        </div>
+      </div>
+
+      <div class="button-container"></div>
+      <button type="reset" class="resetbtn">Reset</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
