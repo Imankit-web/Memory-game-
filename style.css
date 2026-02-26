@@ -6,9 +6,16 @@
   font-family: Geom, sans-serif;
 
 }
-body{
-  background-color: #0E1C36;
 
+body {
+  margin: 0;
+  height: 100vh;
+  
+  background-color: #0E1C36;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
 }
 .main{
   text-align: center;
@@ -94,6 +101,18 @@ align-items: center;
 justify-content: center;
   
   
+}
+
+.bg-box {
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.game-container {
+  text-align: center;
 }
 .boxes:hover{
   background-color: #D7F9FF;
